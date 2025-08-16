@@ -1,0 +1,601 @@
+proxies:
+  - name: Node1
+    type: socks5
+    server: 108.165.87.241
+    port: 6704
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node2
+    type: socks5
+    server: 46.203.52.243
+    port: 5766
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node3
+    type: socks5
+    server: 23.26.53.76
+    port: 6042
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node4
+    type: socks5
+    server: 50.114.92.138
+    port: 5602
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node5
+    type: socks5
+    server: 154.203.39.100
+    port: 5388
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node6
+    type: socks5
+    server: 46.203.52.156
+    port: 5679
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node7
+    type: socks5
+    server: 46.203.52.238
+    port: 5761
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node8
+    type: socks5
+    server: 142.111.67.166
+    port: 5631
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node9
+    type: socks5
+    server: 46.203.52.5
+    port: 5528
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node10
+    type: socks5
+    server: 108.165.87.126
+    port: 6589
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node11
+    type: socks5
+    server: 154.203.43.221
+    port: 5510
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node12
+    type: socks5
+    server: 108.165.180.52
+    port: 6015
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node13
+    type: socks5
+    server: 46.203.52.210
+    port: 5733
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node14
+    type: socks5
+    server: 108.165.87.156
+    port: 6619
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node15
+    type: socks5
+    server: 154.203.43.113
+    port: 5402
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node16
+    type: socks5
+    server: 46.203.52.197
+    port: 5720
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node17
+    type: socks5
+    server: 154.203.42.215
+    port: 6004
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node18
+    type: socks5
+    server: 142.111.67.132
+    port: 5597
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node19
+    type: socks5
+    server: 50.114.92.26
+    port: 5490
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node20
+    type: socks5
+    server: 154.203.39.197
+    port: 5485
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node21
+    type: socks5
+    server: 50.114.92.221
+    port: 5685
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node22
+    type: socks5
+    server: 142.111.67.34
+    port: 5499
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node23
+    type: socks5
+    server: 154.203.42.64
+    port: 5853
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node24
+    type: socks5
+    server: 154.203.43.24
+    port: 5313
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node25
+    type: socks5
+    server: 108.165.87.252
+    port: 6715
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node26
+    type: socks5
+    server: 108.165.87.236
+    port: 6699
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node27
+    type: socks5
+    server: 108.165.87.121
+    port: 6584
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node28
+    type: socks5
+    server: 108.165.87.93
+    port: 6556
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node29
+    type: socks5
+    server: 154.203.42.17
+    port: 5806
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node30
+    type: socks5
+    server: 46.203.52.194
+    port: 5717
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node31
+    type: socks5
+    server: 142.111.67.184
+    port: 5649
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node32
+    type: socks5
+    server: 46.203.52.54
+    port: 5577
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node33
+    type: socks5
+    server: 142.111.67.98
+    port: 5563
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node34
+    type: socks5
+    server: 154.203.43.82
+    port: 5371
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node35
+    type: socks5
+    server: 46.203.52.154
+    port: 5677
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node36
+    type: socks5
+    server: 154.203.43.240
+    port: 5529
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node37
+    type: socks5
+    server: 23.26.53.120
+    port: 6086
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node38
+    type: socks5
+    server: 108.165.87.203
+    port: 6666
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node39
+    type: socks5
+    server: 46.203.52.163
+    port: 5686
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node40
+    type: socks5
+    server: 46.203.52.161
+    port: 5684
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node41
+    type: socks5
+    server: 50.114.92.82
+    port: 5546
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node42
+    type: socks5
+    server: 154.203.43.159
+    port: 5448
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node43
+    type: socks5
+    server: 108.165.87.25
+    port: 6488
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node44
+    type: socks5
+    server: 142.111.67.126
+    port: 5591
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node45
+    type: socks5
+    server: 23.26.53.248
+    port: 6214
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node46
+    type: socks5
+    server: 154.203.42.221
+    port: 6010
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node47
+    type: socks5
+    server: 108.165.180.76
+    port: 6039
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node48
+    type: socks5
+    server: 142.111.67.86
+    port: 5551
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node49
+    type: socks5
+    server: 142.111.67.84
+    port: 5549
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node50
+    type: socks5
+    server: 46.203.52.199
+    port: 5722
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node51
+    type: socks5
+    server: 154.203.42.158
+    port: 5947
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node52
+    type: socks5
+    server: 142.111.67.124
+    port: 5589
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node53
+    type: socks5
+    server: 154.203.39.99
+    port: 5387
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node54
+    type: socks5
+    server: 46.203.52.189
+    port: 5712
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node55
+    type: socks5
+    server: 142.111.67.101
+    port: 5566
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node56
+    type: socks5
+    server: 46.203.52.42
+    port: 5565
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node57
+    type: socks5
+    server: 46.203.52.81
+    port: 5604
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node58
+    type: socks5
+    server: 46.203.52.247
+    port: 5770
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node59
+    type: socks5
+    server: 46.203.52.179
+    port: 5702
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node60
+    type: socks5
+    server: 46.203.52.59
+    port: 5582
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node61
+    type: socks5
+    server: 46.203.52.216
+    port: 5739
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node62
+    type: socks5
+    server: 46.203.52.84
+    port: 5607
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node63
+    type: socks5
+    server: 46.203.52.212
+    port: 5735
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node64
+    type: socks5
+    server: 46.203.52.126
+    port: 5649
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node65
+    type: socks5
+    server: 46.203.52.10
+    port: 5533
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node66
+    type: socks5
+    server: 46.203.52.220
+    port: 5743
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node67
+    type: socks5
+    server: 46.203.52.48
+    port: 5571
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node68
+    type: socks5
+    server: 46.203.52.19
+    port: 5542
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node69
+    type: socks5
+    server: 46.203.52.253
+    port: 5776
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node70
+    type: socks5
+    server: 46.203.52.7
+    port: 5530
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node71
+    type: socks5
+    server: 46.203.52.219
+    port: 5742
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node72
+    type: socks5
+    server: 46.203.52.106
+    port: 5629
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node73
+    type: socks5
+    server: 46.203.52.41
+    port: 5564
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node74
+    type: socks5
+    server: 46.203.52.115
+    port: 5638
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node75
+    type: socks5
+    server: 46.203.52.2
+    port: 5525
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node76
+    type: socks5
+    server: 46.203.52.87
+    port: 5610
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node77
+    type: socks5
+    server: 46.203.52.3
+    port: 5526
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node78
+    type: socks5
+    server: 46.203.52.121
+    port: 5644
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node79
+    type: socks5
+    server: 46.203.52.245
+    port: 5768
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node80
+    type: socks5
+    server: 46.203.52.218
+    port: 5741
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node81
+    type: socks5
+    server: 46.203.52.34
+    port: 5557
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node82
+    type: socks5
+    server: 46.203.52.25
+    port: 5548
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node83
+    type: socks5
+    server: 46.203.52.211
+    port: 5734
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node84
+    type: socks5
+    server: 46.203.52.203
+    port: 5726
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node85
+    type: socks5
+    server: 46.203.52.145
+    port: 5668
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node86
+    type: socks5
+    server: 46.203.52.206
+    port: 5729
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node87
+    type: socks5
+    server: 46.203.52.47
+    port: 5570
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node88
+    type: socks5
+    server: 46.203.52.140
+    port: 5663
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node89
+    type: socks5
+    server: 46.203.52.43
+    port: 5566
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node90
+    type: socks5
+    server: 46.203.52.180
+    port: 5703
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node91
+    type: socks5
+    server: 46.203.52.79
+    port: 5602
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node92
+    type: socks5
+    server: 46.203.52.182
+    port: 5705
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node93
+    type: socks5
+    server: 46.203.52.241
+    port: 5764
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node94
+    type: socks5
+    server: 46.203.52.130
+    port: 5653
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node95
+    type: socks5
+    server: 46.203.52.97
+    port: 5620
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node96
+    type: socks5
+    server: 46.203.52.240
+    port: 5763
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node97
+    type: socks5
+    server: 46.203.52.45
+    port: 5568
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node98
+    type: socks5
+    server: 46.203.52.88
+    port: 5611
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node99
+    type: socks5
+    server: 46.203.52.131
+    port: 5654
+    username: amjoxrfm
+    password: unfgd2edm1os
+  - name: Node100
+    type: socks5
+    server: 46.203.52.44
+    port: 5567
+    username: amjoxrfm
+    password: unfgd2edm1os
